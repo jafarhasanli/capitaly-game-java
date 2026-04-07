@@ -1,0 +1,338 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="0ITfAgObCAWpTg1mnIeE">
+    <mxGraphModel dx="3597" dy="2814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-1" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="200" y="-30" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-2" value="&lt;div style=&quot;&quot;&gt;# index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="200" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-3" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; line-height: 22px; overflow: auto; word-break: break-all; padding: 16px; margin: 0px !important;&quot;&gt;&lt;font size=&quot;1&quot; face=&quot;Menlo, Monaco, Cascadia Mono, Consolas, Ubuntu Mono, DejaVu Sans Mono, Liberation Mono, JetBrains Mono, Fira Code, Cousine, Roboto Mono, Courier New, Courier, sans-serif, system-ui&quot; color=&quot;#0f1115&quot;&gt;&lt;span style=&quot;text-wrap-mode: wrap;&quot;&gt;+ Field(index: int)&lt;br/&gt;+ landOn(player: Player, board: Board): void&lt;br/&gt;+ describe(): String&lt;br/&gt;+ getIndex(): int&lt;/span&gt;&lt;/font&gt;&lt;font face=&quot;Menlo, Monaco, Cascadia Mono, Consolas, Ubuntu Mono, DejaVu Sans Mono, Liberation Mono, JetBrains Mono, Fira Code, Cousine, Roboto Mono, Courier New, Courier, sans-serif, system-ui&quot;&gt;&lt;span style=&quot;text-wrap-mode: wrap;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="200" y="30" width="270" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-4" value="PropertyField&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="260" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-5" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- owner:Player&lt;/div&gt;&lt;div&gt;- hasHouse:boolean&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ PROPERTY_PRICE:int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;+ HOUSE_PRICE:int&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="320" y="290" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GjCRsAP2f1Q_JP0qwZdC-6" value="&lt;div&gt;+ PropertyField(index: int)&lt;/div&gt;&lt;div&gt;+ landOn(player: Player, board: Board): void&lt;/div&gt;&lt;div&gt;+ setOwner(p: Player): void&lt;/div&gt;&lt;div&gt;+ getOwner(): Player&lt;/div&gt;&lt;div&gt;+ setHasHouse(hasHouse: boolean): void&lt;/div&gt;&lt;div&gt;+ hasHouse(): boolean&lt;/div&gt;&lt;div&gt;+ describe(): String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="320" y="360" width="160" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-1" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;LuckyField &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="250" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-2" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- amount: int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="280" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-3" value="&lt;div&gt;+ LuckyField(index: int, amount: int)&lt;/div&gt;&lt;div&gt;+ landOn(player: Player, board: Board): void&lt;/div&gt;&lt;div&gt;+ describe(): String&lt;/div&gt;&lt;div&gt;+ getAmount(): int&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="30" y="310" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-4" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-5" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="560" y="280" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-6" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="560" y="310" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-7" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;ServiceField &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-8" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- amount: int&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="560" y="280" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-9" value="&lt;div&gt;+ ServiceField(index: int, amount: int)&lt;/div&gt;&lt;div&gt;+ landOn(player: Player, board: Board): void&lt;/div&gt;&lt;div&gt;+ describe(): String&lt;/div&gt;&lt;div&gt;+ getAmount(): int&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="560" y="310" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-10" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-11" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1165" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-12" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1195" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-13" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-14" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1165" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-15" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1195" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-16" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-17" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1165" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-18" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1195" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-19" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;CarefulPlayer &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-20" value="&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1165" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-21" value="&lt;div&gt;+ CarefulPlayer(name: String)&lt;/div&gt;&lt;div&gt;+ chooseToBuy(property: PropertyField): boolean&lt;/div&gt;&lt;div&gt;+ chooseToBuildHouse(property: PropertyField): boolean&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="210" y="1195" width="310" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-22" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1115" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-23" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1145" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-24" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1175" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-25" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1115" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-26" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1145" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-27" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1175" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-28" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1115" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-29" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1145" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-30" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1175" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-31" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;GreedyPlayer &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1115" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-32" value="&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="1145" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-33" value="&lt;div&gt;+ GreedyPlayer(name: String)&lt;/div&gt;&lt;div&gt;+ chooseToBuy(property: PropertyField): boolean&lt;/div&gt;&lt;div&gt;+ chooseToBuildHouse(property: PropertyField): boolean&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="-120" y="1175" width="280" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-34" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-35" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1165" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-36" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1195" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-37" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;TacticalPlayer &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1135" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-38" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- skipNextBuy: boolean = false&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1165" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-39" value="&lt;div&gt;+ TacticalPlayer(name: String)&lt;/div&gt;&lt;div&gt;+ chooseToBuy(property: PropertyField): boolean&lt;/div&gt;&lt;div&gt;+ chooseToBuildHouse(property: PropertyField): boolean&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1195" width="310" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-40" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="600.62" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-41" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="630.62" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-42" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="660.62" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-43" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Game &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="600.62" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-44" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- board: Board&lt;/div&gt;&lt;div&gt;- diceSequence: List&amp;lt;Integer&amp;gt;&lt;/div&gt;&lt;div&gt;- diceIndex: int = 0&lt;/div&gt;&lt;div&gt;- rng: Random&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="630.62" width="210" height="99.38" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-45" value="&lt;div&gt;+ Game()&lt;/div&gt;&lt;div&gt;+ loadConfig(filename: String): void&lt;/div&gt;&lt;div&gt;+ loadDice(filename: String): void&lt;/div&gt;&lt;div&gt;+ run(): void&lt;/div&gt;&lt;div&gt;- nextDice(): int&lt;/div&gt;&lt;div&gt;- parsePositiveInt(s: String, what: String): int&lt;/div&gt;&lt;div&gt;- nextNonEmptyLine(br: BufferedReader): String&lt;/div&gt;&lt;div&gt;- printFinalState(winner: Player): void&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="580" y="730" width="270" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-46" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="615.62" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-47" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="310" y="645.62" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-48" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="310" y="675.62" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-49" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;Player &lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="615.62" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-50" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;# name: String&lt;/div&gt;&lt;div&gt;# balance: int = 10000&lt;/div&gt;&lt;div&gt;# position: int = 0&lt;/div&gt;&lt;div&gt;# bankrupt: boolean = false&lt;/div&gt;&lt;div&gt;# ownedProperties: List&amp;lt;PropertyField&amp;gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="310" y="645.62" width="160" height="94.38" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-51" value="&lt;div&gt;+ Player(name: String)&lt;/div&gt;&lt;div&gt;+ chooseToBuy(property: PropertyField): boolean&lt;/div&gt;&lt;div&gt;+ chooseToBuildHouse(property: PropertyField): boolean&lt;/div&gt;&lt;div&gt;+ buyProperty(p: PropertyField): void&lt;/div&gt;&lt;div&gt;+ buildHouse(p: PropertyField): void&lt;/div&gt;&lt;div&gt;+ move(steps: int, board: Board): void&lt;/div&gt;&lt;div&gt;+ pay(amount: int, to: Player, board: Board): void&lt;/div&gt;&lt;div&gt;+ payToBank(amount: int, board: Board): void&lt;/div&gt;&lt;div&gt;+ receive(amount: int, board: Board): void&lt;/div&gt;&lt;div&gt;+ goBankrupt(board: Board): void&lt;/div&gt;&lt;div&gt;+ isBankrupt(): boolean&lt;/div&gt;&lt;div&gt;+ getName(): String&lt;/div&gt;&lt;div&gt;+ getBalance(): int&lt;/div&gt;&lt;div&gt;+ getPosition(): int&lt;/div&gt;&lt;div&gt;+ getOwnedProperties(): List&amp;lt;PropertyField&amp;gt;&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="150" y="740" width="320" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-52" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="400" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-53" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="430" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-54" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="460" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-55" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="400" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-56" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="430" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-57" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="460" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-58" value="Field" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="400" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-59" value="&lt;div style=&quot;&quot;&gt;- index:int&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="430" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-60" value="&lt;div&gt;+ landOn(player, board)&lt;/div&gt;&lt;div&gt;+ describe():String&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="460" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-61" value="&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; font-size: 13px; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; color: rgb(15, 17, 21); text-align: start; margin: 0px !important;&quot;&gt;&lt;pre style=&quot;font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-alternates: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-variant-position: normal; font-variant-emoji: normal; font-stretch: normal; line-height: 22px; font-family: Menlo, Monaco, &amp;quot;Cascadia Mono&amp;quot;, Consolas, &amp;quot;Ubuntu Mono&amp;quot;, &amp;quot;DejaVu Sans Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;JetBrains Mono&amp;quot;, &amp;quot;Fira Code&amp;quot;, Cousine, &amp;quot;Roboto Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, Courier, sans-serif, system-ui; overflow: auto; text-wrap-mode: wrap; word-break: break-all; padding: 16px; margin: 0px !important;&quot;&gt;Board &lt;/pre&gt;&lt;/pre&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="400" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-62" value="&lt;div style=&quot;&quot;&gt;&lt;div&gt;- fields: List&amp;lt;Field&amp;gt;&lt;/div&gt;&lt;div&gt;- players: List&amp;lt;Player&amp;gt;&lt;/div&gt;&lt;div&gt;- verbose: boolean = true&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="430" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-63" value="&lt;div&gt;+ Board()&lt;/div&gt;&lt;div&gt;+ addField(f: Field): void&lt;/div&gt;&lt;div&gt;+ getSize(): int&lt;/div&gt;&lt;div&gt;+ getField(index: int): Field&lt;/div&gt;&lt;div&gt;+ addPlayer(p: Player): void&lt;/div&gt;&lt;div&gt;+ getPlayers(): List&amp;lt;Player&amp;gt;&lt;/div&gt;&lt;div&gt;+ print(s: String): void&lt;/div&gt;&lt;div&gt;+ setVerbose(v: boolean): void&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="530" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-65" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.451;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="GjCRsAP2f1Q_JP0qwZdC-6" target="FUHLvho53bVCGh12nHoG-49">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="110" y="484" as="sourcePoint" />
+            <mxPoint x="270" y="484" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-66" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="FUHLvho53bVCGh12nHoG-51">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="70" y="1065" as="sourcePoint" />
+            <mxPoint x="310" y="1010" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="310" y="1065" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-67" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="20" y="1115" as="sourcePoint" />
+            <mxPoint x="70" y="1065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-68" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="1115" as="sourcePoint" />
+            <mxPoint x="310" y="1065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-69" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="310" y="1065" as="sourcePoint" />
+            <mxPoint x="660" y="1065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-71" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-37">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="610" y="1115" as="sourcePoint" />
+            <mxPoint x="660" y="1065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-72" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="160" y="205" as="sourcePoint" />
+            <mxPoint x="400" y="150" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="400" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-73" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="250" as="sourcePoint" />
+            <mxPoint x="160" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-74" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="GjCRsAP2f1Q_JP0qwZdC-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="441" y="270" as="sourcePoint" />
+            <mxPoint x="400" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-75" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="200" as="sourcePoint" />
+            <mxPoint x="650" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-76" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="635" y="250" as="sourcePoint" />
+            <mxPoint x="645" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-77" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-49">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="430" y="440" as="sourcePoint" />
+            <mxPoint x="910" y="440" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="560" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-81" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="FUHLvho53bVCGh12nHoG-77">
+          <mxGeometry x="0.8052" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-83" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="FUHLvho53bVCGh12nHoG-77">
+          <mxGeometry x="-0.8012" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-78" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="GjCRsAP2f1Q_JP0qwZdC-2" target="FUHLvho53bVCGh12nHoG-61">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="710" y="100" as="sourcePoint" />
+            <mxPoint x="1050" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="990" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-82" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="FUHLvho53bVCGh12nHoG-78">
+          <mxGeometry x="0.8885" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-84" value="*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="FUHLvho53bVCGh12nHoG-78">
+          <mxGeometry x="-0.9439" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-79" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="1" source="FUHLvho53bVCGh12nHoG-63" target="FUHLvho53bVCGh12nHoG-44">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="800" y="670" as="sourcePoint" />
+            <mxPoint x="960" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FUHLvho53bVCGh12nHoG-80" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="FUHLvho53bVCGh12nHoG-79">
+          <mxGeometry x="0.5622" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
